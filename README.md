@@ -67,9 +67,7 @@ or, in MATLAB, `S = score_flight(readmatrix('lio_estimate.csv'), readmatrix('vic
 
 ## Notes on honesty and sources
 
-- **Reference implementations.** This code was written for the portfolio to reproduce the
-  equations of the reports. It is not the original flight firmware. The original Teensy firmware,
-  ROS 2 nodes and Simulink models will be added in `firmware/`, `ros2/` and `simulink/`.
+- **Reference implementations.** This code was written for the portfolio to reproduce the equations of the reports. It is not the original flight firmware. The original DX1 Teensy firmware is in [dx1-uwb-indoor-navigation](https://github.com/AirDX/dx1-uwb-indoor-navigation-FRA), the Simulink models and Navio2 ROS stack of the tilted-motor hexarotor are in [tilted-hexarotor-simscape](https://github.com/MarioJCervantes/tilted-hexarotor-simscape), and the ROS inspection stack is in [airdx-autonomous-inspection](https://github.com/AirDX/airdx-autonomous-inspection).
 - **TR-02** reproduces the simulation of J. M. Arizaga, H. Castañeda and P. Castillo, "Adaptive
   Control for a Tilted-Motors Hexacopter UAS Flying on a Perturbed Environment," ICUAS 2019,
   pp. 171–177, with the parameters of that paper. Entry (2,3) of the allocation matrix is −11.63 × 10⁻⁶:
