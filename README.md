@@ -1,4 +1,5 @@
 # GNC portfolio: models, simulations and evaluation code
+[![tests](https://github.com/MarioJCervantes/gnc-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/MarioJCervantes/gnc-portfolio/actions/workflows/tests.yml)
 
 Code behind the test reports on my portfolio site. Every number and figure in the reports can
 be regenerated from this repository, in MATLAB (or GNU Octave) and C++17.
